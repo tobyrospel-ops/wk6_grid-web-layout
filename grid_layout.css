@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url(Galaxy.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    padding: 20px;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+ul, ol, p, h1, h2, h3 {
+    color: white;
+    text-align: center;
+}
+
+blockquote {
+    color: white;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;     
+  grid-template-rows: 1fr 1fr;        
+  height: 100vh;
+  gap: 20px;
+  padding: 20px;
+}
+
+.grid-item1 {
+  grid-row: span 2;
+  background-color: rgba(5, 39, 75, 0.6); 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5); 
+  color: white; 
+}
+
+.grid-item2 {
+  background-color: rgba(248, 52, 18, 0.308); 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5); 
+  color: white;
+}
+
+.grid-item3 {
+  background-color: rgba(115, 155, 133, 0.406); 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5); 
+  color: white;
+}
+
+.grid-item4 {
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5); 
+  background-color: rgba(86, 11, 156, 0.4);
+  grid-column: span 2;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  text-align: center;
+}
